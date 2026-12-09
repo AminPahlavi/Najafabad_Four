@@ -1,0 +1,125 @@
+{
+  "asset_count": 17,
+  "posters": [
+    {
+      "file": "poster_fa.png",
+      "preview": "poster_fa_preview.png",
+      "title": "پوستر فارسی | توقف احکام اعدام",
+      "lang": "فارسی"
+    },
+    {
+      "file": "poster_en_01.png",
+      "preview": "poster_en_01_preview.png",
+      "title": "FOUR MEN AT RISK",
+      "lang": "English"
+    },
+    {
+      "file": "poster_en_02.png",
+      "preview": "poster_en_02_preview.png",
+      "title": "STOP THE EXECUTIONS",
+      "lang": "English"
+    },
+    {
+      "file": "poster_en_03.png",
+      "preview": "poster_en_03_preview.png",
+      "title": "DON’T WAIT FOR THE MORNING",
+      "lang": "English"
+    },
+    {
+      "file": "poster_en_04.png",
+      "preview": "poster_en_04_preview.png",
+      "title": "FOUR LIVES IN DANGER",
+      "lang": "English"
+    },
+    {
+      "file": "poster_en_05.png",
+      "preview": "poster_en_05_preview.png",
+      "title": "BE THEIR VOICE",
+      "lang": "English"
+    },
+    {
+      "file": "poster_en_06.png",
+      "preview": "poster_en_06_preview.png",
+      "title": "OVERTURN THE DEATH SENTENCES",
+      "lang": "English"
+    },
+    {
+      "file": "poster_en_07.png",
+      "preview": "poster_en_07_preview.png",
+      "title": "THE NAJAFABAD FOUR",
+      "lang": "English"
+    },
+    {
+      "file": "poster_en_08.png",
+      "preview": "poster_en_08_preview.png",
+      "title": "SILENCE CAN KILL",
+      "lang": "English"
+    },
+    {
+      "file": "poster_en_09.png",
+      "preview": "poster_en_09_preview.png",
+      "title": "SAY THEIR NAMES",
+      "lang": "English"
+    },
+    {
+      "file": "poster_en_10.png",
+      "preview": "poster_en_10_preview.png",
+      "title": "KEEP PUBLIC PRESSURE",
+      "lang": "English"
+    },
+    {
+      "file": "poster_en_11.png",
+      "preview": "poster_en_11_preview.png",
+      "title": "BE THEIR VOICE — JOINT",
+      "lang": "English"
+    },
+    {
+      "file": "poster_en_12.png",
+      "preview": "poster_en_12_preview.png",
+      "title": "FOUR LIVES AT RISK",
+      "lang": "English"
+    },
+    {
+      "file": "poster_en_13.png",
+      "preview": "poster_en_13_preview.png",
+      "title": "FOUR NAMES. FOUR LIVES.",
+      "lang": "English"
+    },
+    {
+      "file": "poster_en_14.png",
+      "preview": "poster_en_14_preview.png",
+      "title": "THEIR LIVES MATTER",
+      "lang": "English"
+    },
+    {
+      "file": "poster_en_15.png",
+      "preview": "poster_en_15_preview.png",
+      "title": "SAVE FOUR LIVES",
+      "lang": "English"
+    }
+  ],
+  "original": "original_user_collage.png",
+  "counts": {
+    "normal|direct|None": 400,
+    "normal|reply|L1": 180,
+    "normal|reply|L2": 120,
+    "normal|quote|L1": 300,
+    "premium|direct|None": 200,
+    "premium|reply|L1": 90,
+    "premium|reply|L2": 60,
+    "premium|quote|L1": 150
+  },
+  "normal_direct_min_max": [
+    271,
+    280
+  ],
+  "normal_reply_min_max": [
+    271,
+    280
+  ],
+  "gallery_image_fit": "contain",
+  "gallery_preview_frame": "4:5 letterbox, no cropping",
+  "image_formats": [
+    "PNG"
+  ]
+}
